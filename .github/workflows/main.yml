@@ -12,8 +12,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.7.1
-      - run: gradle build --no-configuration-cache
+      - run: gradle build --no-configuration-cache -p tameall_github
       - uses: actions/upload-artifact@v4
         with:
           name: tameall-jar
-          path: build/libs/*.jar
+          path: tameall_github/build/libs/*.jar
